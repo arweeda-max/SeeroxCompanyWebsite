@@ -1,0 +1,450 @@
+
+
+:root {
+    --brand-green: #059669;
+    --dark-text: #111827;
+    --muted-text: #64748b;
+    --light-green: #F3FCF7;
+    --border-color: #e5e7eb;
+}
+
+body {
+    color: var(--dark-text);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    padding-right: 24px;
+    padding-left: 24px;
+}
+
+/* Header */
+
+.site-header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #f0f1f2;
+}
+
+.navbar {
+    height: 68px;
+    min-height: 68px;
+}
+
+.brand-logo {
+    height: 36px;
+    width: auto;
+}
+
+.nav-link {
+    color: #374151;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--brand-green);
+}
+
+.install-btn,
+.primary-btn {
+    background: var(--brand-green);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 11px 27px;
+    transition: all .3s ease;
+}
+
+.install-btn {
+    padding: 10px 20px;
+}
+
+.install-btn:hover,
+.primary-btn:hover {
+    background: #047857;
+    color: #fff;
+    box-shadow: 0 12px 24px rgba(5, 150, 105, .20);
+}
+
+/* Hero */
+
+.hero-section {
+    background: var(--light-green);
+}
+
+.hero-section .row {
+    --bs-gutter-x: 3.5rem;
+    --bs-gutter-y: 3.5rem;
+}
+
+.hero-title,
+.hero-copy,
+.hero-section .primary-btn {
+    position: relative;
+    top: -9px;
+}
+
+.hero-badge {
+    background: var(--brand-green);
+    padding: 7.5px 16px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.hero-title {
+    font-size: 48px;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.hero-title span {
+    color: var(--brand-green);
+}
+
+.hero-copy {
+    color: var(--muted-text);
+    font-size: 18px;
+    line-height: 1.625;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 672px;
+    height: auto;
+}
+
+/* Features */
+
+.features-section {
+    background: #fff;
+}
+
+.features-section .row {
+    --bs-gutter-x: 4rem;
+}
+
+.features-section > .container > .text-center,
+.setup-section > .container > .text-center,
+.faq-section > .container > .text-center {
+    margin-bottom: 64px !important;
+}
+
+.section-title {
+    font-size: 36px;
+    line-height: 1;
+    font-weight: 700;
+}
+
+.feature-image {
+    width: 100%;
+    transition: opacity .4s ease;
+}
+
+.feature-item {
+    border-bottom: 2px solid var(--border-color);
+    overflow: hidden;
+}
+
+.feature-btn {
+    border: 0;
+    background: transparent;
+    padding: 24px;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.4;
+    text-align: left;
+}
+
+.feature-icon {
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #edf0f2;
+    border-radius: 50%;
+    flex-shrink: 0;
+    transition: all .25s ease;
+}
+
+.feature-icon.active {
+    background: var(--brand-green);
+    color: #fff;
+}
+
+.feature-content {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows .45s cubic-bezier(.4, 0, .2, 1);
+    padding: 0 24px;
+}
+
+.feature-content.open {
+    grid-template-rows: 1fr;
+}
+
+.feature-content > div {
+    overflow: hidden;
+}
+
+.feature-content p {
+    color: var(--muted-text);
+    padding-bottom: 24px;
+    margin: 0;
+}
+
+/* Setup */
+
+.setup-section {
+    background: var(--light-green);
+}
+
+.setup-section .container {
+    max-width: 1152px;
+}
+
+.setup-section .section-title,
+.faq-section .section-title {
+    font-size: 36px;
+    line-height: 40px;
+}
+
+.step-circle {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--brand-green);
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.step-title {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.step-copy {
+    color: var(--muted-text);
+}
+
+
+/* FAQ Section */
+
+.accordion-item {
+    margin-bottom: 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 16px !important;
+    overflow: hidden;
+}
+
+.faq-section .container {
+    max-width: 896px;
+}
+
+.faq-section .row {
+    display: block;
+}
+
+.faq-section .col-lg-9 {
+    width: 100%;
+}
+
+/* FAQ Question Button */
+
+.accordion-button {
+    font-weight: 600;
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Open and Closed State */
+
+.accordion-button:not(.collapsed) {
+    color: #000 !important;
+    background: #fff !important;
+}
+
+.accordion-button:focus {
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* FAQ Answer */
+
+.accordion-body {
+    color: #64748b;
+    background: #fff;
+}
+
+/* Remove Bootstrap Default Arrow */
+
+.accordion-button::after {
+    display: none !important;
+}
+
+/* Custom Plus and Cross Icons */
+
+.faq-icon {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none !important;
+    border-radius: 50%;
+    background: transparent !important;
+    font-size: 25px;
+    font-weight: 800 !important;
+    color: #000 !important;
+    transition: none !important;
+}
+
+/* Keep Icon Black When Open */
+
+.accordion-button:not(.collapsed) .faq-icon {
+    background: transparent !important;
+    color: #000 !important;
+    border: none !important;
+    font-weight: 800 !important;
+}
+
+/* CTA */
+
+.cta-section {
+    background: linear-gradient(135deg, #064e3b 0%, #059669 100%);
+}
+
+.cta-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.cta-copy {
+    max-width: 900px;
+    color: #dbeafe;
+    font-size: 18px;
+}
+
+.cta-btn {
+    background: #fff;
+    color: var(--brand-green);
+    border-radius: 12px;
+    padding: 14px 28px;
+    font-weight: 800;
+}
+
+.cta-btn:hover {
+    background: #fff;
+    color: #047857;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .15);
+}
+
+/* Footer */
+
+.footer-link a {
+    color: var(--brand-green);
+    text-decoration: none;
+}
+
+/* Responsive */
+
+@media (max-width: 767.98px) {
+
+    .navbar {
+        height: 68px;
+        min-height: 68px;
+    }
+
+    .navbar-collapse {
+        background: #fff;
+        border-top: 1px solid #f0f1f2;
+        margin: 8px -24px -8px;
+        padding: 16px 24px 20px;
+    }
+
+    .navbar-nav {
+        gap: 4px;
+    }
+
+    .install-btn {
+        margin-top: 8px;
+        text-align: center;
+    }
+
+    .hero-section .row {
+        --bs-gutter-x: 3rem;
+        --bs-gutter-y: 3.5rem;
+    }
+
+    .features-section .row {
+        --bs-gutter-x: 1.5rem;
+    }
+
+    .hero-section .container {
+        padding-top: 40px !important;
+    }
+
+    .hero-title {
+        font-size: 48px;
+    }
+
+    .hero-copy {
+        font-size: 16px;
+    }
+
+    .hero-title,
+    .hero-copy {
+        top: -9px;
+    }
+
+    .hero-section .primary-btn {
+        top: 1px;
+        margin-top: 18px !important;
+    }
+}
+
+@media (min-width: 992px) {
+
+    .navbar {
+        height: 76px;
+        min-height: 76px;
+    }
+
+    .hero-title {
+        font-size: 60px;
+        line-height: 1;
+    }
+}
+
+@media (min-width: 1024px) {
+    .section-title {
+        font-size: 48px;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .setup-section .section-title,
+    .faq-section .section-title {
+        font-size: 36px;
+        line-height: 40px;
+    }
+}
+
